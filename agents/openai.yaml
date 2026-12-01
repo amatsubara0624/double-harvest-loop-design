@@ -1,0 +1,4 @@
+interface:
+  display_name: "ダブルハーベストループ設計スキル"
+  short_description: "顧客価値からデータ循環・収益・競争優位まで事業仮説を検証します"
+  default_prompt: "$double-harvest-loop-design を使って、この事業案のデータ価値循環、収益性、競争優位、検証計画を整理してください。"
