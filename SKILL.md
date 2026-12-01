@@ -1,6 +1,6 @@
 ---
 name: double-harvest-loop-design
-description: Design and review data-enabled business models by connecting customer outcomes, data acquisition, product or decision improvement, economics, governance, and compounding advantage; use for new-business concepts, AI or data strategy, and data flywheels, not model implementation or generic analytics.
+description: Design or review business models where data improves customer value and economics. Use for data flywheels and business viability, not ML implementation or routine analytics.
 ---
 
 # ダブルハーベストループ設計スキル
@@ -16,6 +16,8 @@ description: Design and review data-enabled business models by connecting custom
 
 ## 設計する
 
+新規案の全体設計では以下の観点を使う。既存案の修正・比較では、合意済みの前提を再利用し、依頼に関係する観点だけを扱う。
+
 1. **最終価値を定義する。** 誰の、どの状況を、何から何へ変えるかを一文にし、モデル精度ではなく顧客・業務・社会の成果指標を置く。
 2. **価値が生まれる介入を特定する。** 予測、推奨、優先順位付け、自動化、可視化などが、誰のどの判断または製品動作をどう変えるかをつなぐ。
 3. **必要なデータを逆算する。** データ項目だけでなく、発生イベント、取得主体、データ主体、利用権限、鮮度、粒度、網羅性、ラベル、品質、取得コストを確認する。
@@ -24,7 +26,7 @@ description: Design and review data-enabled business models by connecting custom
 6. **事業として成立させる。** 支払者と課金根拠、売上・粗利への寄与、データ取得・整備・推論・運用・販売の費用、価値が出るまでの資金と期間を確認する。
 7. **優位性と信頼を検証する。** データが多いだけでなく、取得経路、権利、独自性、更新速度、現場への組み込み、模倣時間が優位を生むかを問う。目的、同意・契約、最小化、品質、公平性、セキュリティ、保持・削除も事業条件に含める。
 
-詳細な項目、循環の書式、審査ゲート、失敗パターンは [設計・審査フレームワーク](references/framework.md) を読む。
+詳細な審査項目や循環の書式が必要なときは、[設計・審査フレームワーク](references/framework.md) の該当部分を読む。
 
 ## 改善循環と成長循環を分ける
 
